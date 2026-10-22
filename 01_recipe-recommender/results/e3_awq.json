@@ -1,0 +1,58 @@
+{
+  "experiment": "E3_quantization",
+  "mode": "awq",
+  "model": "qwen",
+  "concurrency_levels": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "results": [
+    {
+      "concurrency": 1,
+      "total_requests": 4,
+      "total_time": 2.2596540451049805,
+      "throughput": 1.7701824793335412,
+      "avg_latency": 0.5642815828323364,
+      "p50": 0.5147840976715088,
+      "p95": 0.9167537689208984,
+      "p99": 0.9167537689208984,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 16,
+      "total_time": 1.743274211883545,
+      "throughput": 9.178131524536566,
+      "avg_latency": 0.4344887435436249,
+      "p50": 0.44339418411254883,
+      "p95": 0.5078916549682617,
+      "p99": 0.5078916549682617,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 32,
+      "total_time": 1.8499104976654053,
+      "throughput": 17.298134174806908,
+      "avg_latency": 0.4538619816303253,
+      "p50": 0.42951178550720215,
+      "p95": 0.5147533416748047,
+      "p99": 0.5147533416748047,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 64,
+      "total_time": 2.127256393432617,
+      "throughput": 30.085701092536056,
+      "avg_latency": 0.5191561952233315,
+      "p50": 0.5087378025054932,
+      "p95": 0.6136972904205322,
+      "p99": 0.614750862121582,
+      "success_rate": 1.0
+    }
+  ],
+  "timestamp": "2026-09-23 13:26:52"
+}

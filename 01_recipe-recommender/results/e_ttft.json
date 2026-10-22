@@ -1,0 +1,73 @@
+{
+  "experiment": "TTFT",
+  "concurrency_levels": [
+    1,
+    4,
+    8,
+    16,
+    32
+  ],
+  "results": [
+    {
+      "concurrency": 1,
+      "total_requests": 4,
+      "success_count": 4,
+      "ttft_avg": 0.23427035001805052,
+      "ttft_p50": 0.20845210005063564,
+      "ttft_p95": 0.33357020001858473,
+      "ttft_p99": 0.33357020001858473,
+      "total_avg": 0.47087935006129555,
+      "total_p95": 0.6420267000794411,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 16,
+      "success_count": 16,
+      "ttft_avg": 0.18888896248972742,
+      "ttft_p50": 0.2011400000192225,
+      "ttft_p95": 0.2044539999915287,
+      "ttft_p99": 0.2044539999915287,
+      "total_avg": 0.4695253124809824,
+      "total_p95": 0.551499699940905,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 32,
+      "success_count": 32,
+      "ttft_avg": 0.24273642812477192,
+      "ttft_p50": 0.232190000009723,
+      "ttft_p95": 0.3090026000281796,
+      "ttft_p99": 0.3090271999826655,
+      "total_avg": 0.5276760906235722,
+      "total_p95": 0.5421949999872595,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 64,
+      "success_count": 64,
+      "ttft_avg": 0.32383188593121304,
+      "ttft_p50": 0.32747200003359467,
+      "ttft_p95": 0.4062112000538036,
+      "ttft_p99": 0.4967232000781223,
+      "total_avg": 0.5628559624965419,
+      "total_p95": 0.6222259999485686,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 32,
+      "total_requests": 128,
+      "success_count": 128,
+      "ttft_avg": 0.2833220835964312,
+      "ttft_p50": 0.2889342999551445,
+      "ttft_p95": 0.375910299946554,
+      "ttft_p99": 0.3846792000113055,
+      "total_avg": 0.6321311515612251,
+      "total_p95": 0.7194143000524491,
+      "success_rate": 1.0
+    }
+  ],
+  "timestamp": "2026-09-26 22:59:08"
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "long_context",
+  "lengths": [
+    1024,
+    2048,
+    4096
+  ],
+  "results": [
+    {
+      "target_tokens": 1024,
+      "actual_prompt_tokens": 1063,
+      "latency": 0.2648348808288574,
+      "status": 200,
+      "success": true,
+      "content_preview": "这段文本是重复的“这是一段测试文本，用于构造长上下文。”，没有实际的内容或信息。"
+    },
+    {
+      "target_tokens": 2048,
+      "actual_prompt_tokens": 2087,
+      "latency": 0.3080906867980957,
+      "status": 200,
+      "success": true,
+      "content_preview": "这段话是重复的“这是一段测试文本，用于构造长上下文。”，没有实际的内容或信息。"
+    },
+    {
+      "target_tokens": 4096,
+      "actual_prompt_tokens": 4135,
+      "latency": 0.35830235481262207,
+      "status": 200,
+      "success": true,
+      "content_preview": "这段话是重复的“这是一段测试文本，用于构造长上下文”。没有具体内容或信息。"
+    }
+  ],
+  "timestamp": "2026-10-07 10:35:29"
+}

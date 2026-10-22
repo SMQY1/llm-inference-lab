@@ -1,0 +1,48 @@
+{
+  "experiment": "E5_rerun",
+  "cache_mode": "off",
+  "prompt_mode": "same",
+  "results": [
+    {
+      "concurrency": 1,
+      "total_requests": 4,
+      "throughput": 2.360973028654416,
+      "avg_latency": 0.42301344871520996,
+      "p50": 0.4318861961364746,
+      "p95": 0.43474841117858887,
+      "p99": 0.43474841117858887,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 16,
+      "throughput": 9.126239750145409,
+      "avg_latency": 0.436951607465744,
+      "p50": 0.41100215911865234,
+      "p95": 0.5151839256286621,
+      "p99": 0.5151839256286621,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 32,
+      "throughput": 15.673911720820742,
+      "avg_latency": 0.4965018406510353,
+      "p50": 0.5042648315429688,
+      "p95": 0.5397799015045166,
+      "p99": 0.5403826236724854,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 64,
+      "throughput": 24.832107633523172,
+      "avg_latency": 0.6317901127040386,
+      "p50": 0.624802827835083,
+      "p95": 0.6929857730865479,
+      "p99": 0.6979007720947266,
+      "success_rate": 1.0
+    }
+  ],
+  "timestamp": "2026-09-26 23:13:56"
+}

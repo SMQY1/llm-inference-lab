@@ -1,0 +1,8 @@
+{
+  "total": 20,
+  "identical": 1,
+  "similar": 17,
+  "different": 2,
+  "consistency_rate": 0.9,
+  "notes": "人工判定：完全一致=1（Hello 翻译），语义相同=17，有偏差=2（#11 热量数值、#14 钙含量）。有偏差均为数值不确定性，问题本身无标准答案。"
+}

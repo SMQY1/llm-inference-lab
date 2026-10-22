@@ -1,0 +1,58 @@
+{
+  "experiment": "E1_rerun_vllm_only",
+  "framework": "vLLM",
+  "base_url": "http://localhost:8001",
+  "single_avg_latency": 0.5243528683980306,
+  "single_samples": [
+    0.4278836250305176,
+    0.41649293899536133,
+    0.7286820411682129
+  ],
+  "concurrent": [
+    {
+      "concurrency": 1,
+      "total_requests": 3,
+      "total_time": 1.552405595779419,
+      "throughput": 1.9324846600374337,
+      "avg_latency": 0.5162961483001709,
+      "p50": 0.40691256523132324,
+      "p95": 0.757514476776123,
+      "p99": 0.757514476776123,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 12,
+      "total_time": 1.4929349422454834,
+      "throughput": 8.037858623598911,
+      "avg_latency": 0.4967927932739258,
+      "p50": 0.518275260925293,
+      "p95": 0.5418353080749512,
+      "p99": 0.5418353080749512,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 24,
+      "total_time": 1.439931869506836,
+      "throughput": 16.667455251351434,
+      "avg_latency": 0.47678811351458233,
+      "p50": 0.46149182319641113,
+      "p95": 0.5150942802429199,
+      "p99": 0.5170316696166992,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 48,
+      "total_time": 2.3075737953186035,
+      "throughput": 20.8010682463885,
+      "avg_latency": 0.7313527862230936,
+      "p50": 0.6975760459899902,
+      "p95": 0.9433450698852539,
+      "p99": 0.9463744163513184,
+      "success_rate": 1.0
+    }
+  ],
+  "timestamp": "2026-09-26 22:59:56"
+}

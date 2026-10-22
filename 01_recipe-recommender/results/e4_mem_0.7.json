@@ -1,0 +1,58 @@
+{
+  "experiment": "E4_param_tuning",
+  "gpu_memory_utilization": "0.7",
+  "model": "qwen",
+  "concurrency_levels": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "results": [
+    {
+      "concurrency": 1,
+      "total_requests": 4,
+      "total_time": 2.3056583404541016,
+      "throughput": 1.7348624164377262,
+      "avg_latency": 0.5757597088813782,
+      "p50": 0.6002497673034668,
+      "p95": 0.6950781345367432,
+      "p99": 0.6950781345367432,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 16,
+      "total_time": 2.572298288345337,
+      "throughput": 6.22011843357879,
+      "avg_latency": 0.6414856314659119,
+      "p50": 0.680741548538208,
+      "p95": 0.716963529586792,
+      "p99": 0.716963529586792,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 32,
+      "total_time": 2.143336057662964,
+      "throughput": 14.929996575008373,
+      "avg_latency": 0.5316599383950233,
+      "p50": 0.5098750591278076,
+      "p95": 0.6663029193878174,
+      "p99": 0.6663050651550293,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 64,
+      "total_time": 2.4711101055145264,
+      "throughput": 25.89929111502465,
+      "avg_latency": 0.6111254766583443,
+      "p50": 0.5810141563415527,
+      "p95": 0.7689297199249268,
+      "p99": 0.7694487571716309,
+      "success_rate": 1.0
+    }
+  ],
+  "timestamp": "2026-09-23 15:27:51"
+}

@@ -1,0 +1,64 @@
+{
+  "experiment": "order_bias",
+  "gpu_memory_utilization": "0.9",
+  "round": "2",
+  "results": [
+    {
+      "concurrency": 1,
+      "total_requests": 3,
+      "total_time": 1.1659693717956543,
+      "throughput": 2.572966385368976,
+      "avg_latency": 0.387775977452596,
+      "p50": 0.3939695358276367,
+      "p95": 0.4030730724334717,
+      "p99": 0.4030730724334717,
+      "success_rate": 1.0,
+      "success_count": 3,
+      "failure_count": 0,
+      "failure_samples": []
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 12,
+      "total_time": 1.3143830299377441,
+      "throughput": 9.129758774022198,
+      "avg_latency": 0.4360443552335103,
+      "p50": 0.425673246383667,
+      "p95": 0.5127856731414795,
+      "p99": 0.5127856731414795,
+      "success_rate": 1.0,
+      "success_count": 12,
+      "failure_count": 0,
+      "failure_samples": []
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 24,
+      "total_time": 1.448336124420166,
+      "throughput": 16.570739067637547,
+      "avg_latency": 0.47859760125478107,
+      "p50": 0.4930589199066162,
+      "p95": 0.6290044784545898,
+      "p99": 0.6290276050567627,
+      "success_rate": 1.0,
+      "success_count": 24,
+      "failure_count": 0,
+      "failure_samples": []
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 48,
+      "total_time": 1.53566575050354,
+      "throughput": 31.256801803557153,
+      "avg_latency": 0.5000384797652563,
+      "p50": 0.5109736919403076,
+      "p95": 0.5350334644317627,
+      "p99": 0.5409631729125977,
+      "success_rate": 1.0,
+      "success_count": 48,
+      "failure_count": 0,
+      "failure_samples": []
+    }
+  ],
+  "timestamp": "2026-10-07 10:49:39"
+}

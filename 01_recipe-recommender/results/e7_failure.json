@@ -1,0 +1,68 @@
+{
+  "experiment": "E7_failure",
+  "results": [
+    {
+      "test": "over_concurrency",
+      "concurrency": 32,
+      "total": 64,
+      "success_count": 64,
+      "failure_count": 0,
+      "success_rate": 1.0,
+      "total_time": 1.6578047275543213,
+      "failure_samples": []
+    },
+    {
+      "test": "over_concurrency",
+      "concurrency": 64,
+      "total": 128,
+      "success_count": 128,
+      "failure_count": 0,
+      "success_rate": 1.0,
+      "total_time": 2.6135547161102295,
+      "failure_samples": []
+    },
+    {
+      "test": "over_concurrency",
+      "concurrency": 128,
+      "total": 256,
+      "success_count": 256,
+      "failure_count": 0,
+      "success_rate": 1.0,
+      "total_time": 3.919776678085327,
+      "failure_samples": []
+    },
+    {
+      "test": "long_output",
+      "max_tokens": 200,
+      "latency": 0.4170417785644531,
+      "status": 200,
+      "success": true,
+      "error": null
+    },
+    {
+      "test": "long_output",
+      "max_tokens": 1000,
+      "latency": 0.40537190437316895,
+      "status": 200,
+      "success": true,
+      "error": null
+    },
+    {
+      "test": "long_output",
+      "max_tokens": 2000,
+      "latency": 0.18316388130187988,
+      "status": 400,
+      "success": false,
+      "error": "{\"error\":{\"message\":\"This model's maximum context length is 2048 tokens. However, you requested 2000 output tokens and your prompt contains at least 49 input tokens, for a total of at least 2049 token"
+    },
+    {
+      "test": "long_input",
+      "prompt_tokens_approx": 5000,
+      "latency": 0.2046515941619873,
+      "status": 400,
+      "success": false,
+      "error": "{\"error\":{\"message\":\"This model's maximum context length is 2048 tokens. However, you requested 100 output tokens and your prompt contains at least 1949 input tokens, for a total of at least 2049 toke"
+    }
+  ],
+  "timestamp": "2026-09-26 23:18:06"
+}

@@ -1,0 +1,45 @@
+{
+  "experiment": "E1_rerun_hf_gpu_first_run",
+  "run": "first",
+  "framework": "HF-native-GPU",
+  "note": "第一次跑，并发 16 超时崩溃，JSON 未生成。",
+  "single_samples": [5.075, 2.623, 2.636],
+  "single_avg_latency": 3.445,
+  "concurrent": [
+    {
+      "concurrency": 1,
+      "total_requests": 3,
+      "avg_latency": 2.593,
+      "p95": 2.640,
+      "throughput": 0.39,
+      "success_rate": 1.0,
+      "note": "重建数据"
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 12,
+      "avg_latency": 12.279,
+      "p95": 15.044,
+      "throughput": 0.32,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 24,
+      "avg_latency": 39.280,
+      "p95": 42.141,
+      "throughput": 0.20,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 48,
+      "avg_latency": null,
+      "p95": null,
+      "throughput": 0,
+      "success_rate": 0.0,
+      "note": "超时崩溃（>120s），未记录完整数据"
+    }
+  ],
+  "timestamp": "2026-09-26 23:4X（第一次）"
+}

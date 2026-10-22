@@ -1,0 +1,59 @@
+{
+  "experiment": "E5_prefix_cache",
+  "cache_mode": "on",
+  "prompt_mode": "same",
+  "model": "qwen",
+  "concurrency_levels": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "results": [
+    {
+      "concurrency": 1,
+      "total_requests": 4,
+      "total_time": 1.750467300415039,
+      "throughput": 2.285104097089727,
+      "avg_latency": 0.437126100063324,
+      "p50": 0.4550743103027344,
+      "p95": 0.5138998031616211,
+      "p99": 0.5138998031616211,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 4,
+      "total_requests": 16,
+      "total_time": 1.6842217445373535,
+      "throughput": 9.49993672264047,
+      "avg_latency": 0.41690753400325775,
+      "p50": 0.42516517639160156,
+      "p95": 0.45092129707336426,
+      "p99": 0.45092129707336426,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 32,
+      "total_time": 1.9132299423217773,
+      "throughput": 16.725642481408578,
+      "avg_latency": 0.45009905099868774,
+      "p50": 0.4417455196380615,
+      "p95": 0.5132021903991699,
+      "p99": 0.5142045021057129,
+      "success_rate": 1.0
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 64,
+      "total_time": 1.8370845317840576,
+      "throughput": 34.83780898086782,
+      "avg_latency": 0.45423291623592377,
+      "p50": 0.4547097682952881,
+      "p95": 0.5114800930023193,
+      "p99": 0.5120494365692139,
+      "success_rate": 1.0
+    }
+  ],
+  "timestamp": "2026-09-25 13:21:53"
+}
