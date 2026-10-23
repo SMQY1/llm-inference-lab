@@ -21,3 +21,14 @@ Thumbs.db
 # 临时日志
 *.log
 *.tmp
+
+# 忽略 PDF 报告
+*.pdf
+
+# 忽略实验报告问答
+实验报告问答/
+
+# 忽略 Jupyter 缓存
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
